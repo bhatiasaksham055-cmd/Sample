@@ -1,10 +1,14 @@
 <html>
+    <head>
+        <title>Addition Example</title>
+    </head>
     <body>
         <h2> Addition of Two Numbers </h2>
         <input type="number" id="num1" placeholder="Enter first number" />
         <input type="number" id="num2" placeholder="Enter second number" />
         <button onclick="addNumbers()">Add</button>
         <button onclick="mulNumbers()">Multiply</button>
+        <button onclick="divnumbers()">Division</button>
         <h3 id="result"></h3>
         <script>
             function addNumbers() {
@@ -21,6 +25,14 @@
 
                 document.getElementById("result").innerHTML = "Multiplication: " + mul;
             }
+            function divnumbers(){
+                let a=Number(document.getElementById("num1").value);
+                let b=Number(document.getElementById("num2").value);
+                let div = a/ b;
+                document.getElementById("result").innerHTML = "Division: " + div;
+            }
+
+            
         </script>
     </body>
 </html>
