@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Java Script Example</h2>
+    <p id="Result"></p>
+    <script>
+        //Creating an array
+        let students=["John","Mary","Peter","David"];
+        //Displaying the array
+        document.getElementById("Result").innerHTML=students;
+        let fruits=["Apple","Banana","Mango","Orange"];
+        document.write(fruits);
+        //Adding an  element
+        fruits.push("Grape");
+        document.write(fruits);
+        //removing an elements
+        fruits.pop();
+        document.write(fruits);
+        //displaying arryay
+        document.getElementById("Result").innerHTML=students;
+        document.write("<br>Array length is: "+students.length);
+        console.log("Before:"+students);
+        students.push("Tom");
+        console.log("After:"+students);
+        students.pop();
+        console.log("After pop:"+students);
+        students.shift();
+        console.log("After shift:"+students);
+        students.unshift("Tom");
+        console.log("After unshift:"+students);
+    </script>
+</body>
+</html>

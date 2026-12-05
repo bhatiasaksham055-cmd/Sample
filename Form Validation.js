@@ -3,7 +3,7 @@ function validateForm(){
     let password = document.getElementById("password").value;
     let email = document.getElementById("email").value;
     
-    //reset prevoius massages
+    
     document.getElementById("usernameError").innerHTML = "";
     document.getElementById("passwordError").innerHTML = "";
     document.getElementById("emailError").innerHTML = "";

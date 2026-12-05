@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let employees=[
+            {id:101,name:"Abhijit",age:28,salary:50000},
+            {id:102,name:"Rakesh",age:30,salary:60000},
+            {id:103,name:"Suresh",age:25,salary:45000},    
+        ];
+        console.log(employees);
+        let filteredSalary = employees.filter(employee => employee.salary > 30000);
+        console.log(filteredSalary);
+        let increasedSalary = employees.map(employee => ({
+            ...employee,
+            salary: employee.salary * 1.1
+        }));
+        console.log(increasedSalary);
+        
+    </script>
+</body>
+</html>
