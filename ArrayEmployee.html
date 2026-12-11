@@ -13,14 +13,37 @@
             {id:103,name:"Suresh",age:25,salary:45000},    
         ];
         console.log(employees);
-        let filteredSalary = employees.filter(employee => employee.salary > 30000);
-        console.log(filteredSalary);
-        let increasedSalary = employees.map(employee => ({
-            ...employee,
-            salary: employee.salary * 1.1
-        }));
-        console.log(increasedSalary);
+       for(let emp of employees){
+        document.write(emp.id+" "+emp.name+" "+emp.age+" "+emp.salary+"<br>");
+       }
+      let emplyoeeNames=employees
+      .filter(emp=>emp.salary>30000)
+      .map(emp=>emp.name);
+      document.write("Employee with salary > 30000: "+emplyoeeNames);
+
+      let totalSalary=employees.reduce((total,emp)=>total+emp.salary,0);
+      document.write("<br>Total Salary: "+totalSalary);
+
+      let averageSalary=totalSalary/employees.length;
+      document.write("<br>Average Salary: "+averageSalary);
         
+      let employeesWithSalaryIncreased = employees.map((emp) => {
+                const increasedEmployee = {...emp, salary: emp.salary * 1.1};
+                return increasedEmployee;
+            });
+            document.write("<br>Employee with salary increased: ");
+            document.write(
+                employeesWithSalaryIncreased.map((emp) => emp.name + ": " + emp.salary).join(", ")
+            );
+
+            employees.forEach((emp) => {
+                if (emp.salary < 50000) {
+                    document.write(emp.name + ",");
+                }
+            });
+            let employee1=employees.filter((emp) => emp.name.startsWith("A"));
+            document.write("<br>Employee  name starting with A: "+employee1.map((emp)=>emp.name).join(", "));
+           
     </script>
 </body>
 </html>
